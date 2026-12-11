@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宿の運営は、そのままに。Googleマップの管理は、私たちに。｜ELATOWA</title>
+<meta name="description" content="旅館・民宿・小規模ホテル、観光地の飲食店のためのGoogleマップ管理代行。日本語・外国語の口コミ返信、写真・施設情報の整備、競合比較つき月次レポートまで。月額14,800円（税別）一律、初期費用0円、最低契約期間なし。まずは返信案3件＋改善点3つの無料サンプルから。全国・オンライン対応。">
+<meta property="og:title" content="宿の運営は、そのままに。Googleマップの管理は、私たちに。｜ELATOWA">
+<meta property="og:description" content="口コミ返信・外国語対応・施設情報の整備・月次レポートまで。月額14,800円（税別）一律、初期0円、縛りなし。無料サンプルから始められます。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://elatowa.f5.si/review/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23101216'/%3E%3Crect x='14' y='12' width='10' height='40' fill='%23ff6a00'/%3E%3Crect x='30' y='12' width='20' height='10' fill='%23fff'/%3E%3Crect x='30' y='27' width='14' height='8' fill='%23fff'/%3E%3Crect x='30' y='42' width='20' height='10' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#101216; --ink2:#171a20; --paper:#faf7f1; --paper2:#f1eadf;
+  --orange:#ff6a00; --orange-d:#d95400; --amber:#ffb25e;
+  --mut:#5c6068; --line:rgba(16,18,22,.14); --line-w:rgba(255,255,255,.16);
+  --radius:20px; --ease:cubic-bezier(.22,1,.36,1);
+  --font:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--paper);color:var(--ink);line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+::selection{background:var(--orange);color:#fff}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.7em 1.2em;z-index:200}
+.skip:focus{left:0}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.en{font-family:"Helvetica Neue",Arial,sans-serif;letter-spacing:.28em;font-weight:700;text-transform:uppercase}
+.bar{display:inline-block;width:.34em;height:1em;background:var(--orange);vertical-align:-.12em;margin-right:.28em;box-shadow:0 0 18px rgba(255,106,0,.55)}
+.stars{color:#f5a623;letter-spacing:.12em;white-space:nowrap}
+.stars .off{color:#d8d2c6}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:100;color:#fff;background:rgba(16,18,22,.94);backdrop-filter:blur(12px)}
+.hd-in{display:flex;align-items:center;gap:1.4rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-weight:900;letter-spacing:.14em;font-size:1.15rem}
+.logo .mark{width:26px;height:26px;flex:none}
+.logo small{font-size:.62rem;letter-spacing:.3em;opacity:.75;font-weight:700}
+nav.main{margin-left:auto;display:flex;gap:1.6rem;font-size:.86rem;font-weight:700}
+nav.main a{text-decoration:none;opacity:.88;position:relative;padding:.2em 0}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--orange);transition:width .35s var(--ease)}
+nav.main a:hover{opacity:1}nav.main a:hover::after{width:100%}
+.hd-cta{margin-left:1.6rem;background:var(--orange);color:#fff;text-decoration:none;font-weight:800;font-size:.86rem;padding:.62em 1.25em;border-radius:999px;transition:transform .3s var(--ease),background .3s;white-space:nowrap}
+.hd-cta:hover{background:var(--orange-d);transform:translateY(-2px)}
+.bizbar{margin-top:86px;background:var(--ink);color:#fff;position:relative;z-index:5}
+.bizbar .wrap{display:flex;gap:.5rem;padding:.55rem 0;flex-wrap:wrap}
+.bizbar a{text-decoration:none;font-size:.8rem;font-weight:700;padding:.42em 1em;border:1px solid var(--line-w);border-radius:999px;opacity:.85;transition:.3s}
+.bizbar a:hover{opacity:1;border-color:var(--orange)}
+.bizbar a[aria-current]{background:var(--orange);border-color:var(--orange);opacity:1}
+
+/* hero */
+.hero{position:relative;background:var(--ink);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(720px 460px at 86% 8%,rgba(255,106,0,.30),transparent 62%),
+  radial-gradient(560px 420px at 4% 96%,rgba(255,178,94,.14),transparent 60%)}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:3.2rem;align-items:center;padding:clamp(3rem,7vh,5.4rem) 0 clamp(3rem,7vh,5rem)}
+.hero-kicker{display:flex;align-items:center;gap:.8rem;font-size:.78rem;color:var(--amber);margin-bottom:1.3rem}
+.hero-kicker::after{content:"";height:1px;flex:0 0 72px;background:linear-gradient(90deg,var(--orange),transparent)}
+h1{font-size:clamp(2rem,4.1vw,3.35rem);line-height:1.3;font-weight:900;letter-spacing:.01em}
+h1 .line{display:block;overflow:hidden}
+h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1s var(--ease) forwards}
+h1 .line:nth-child(2)>span{animation-delay:.14s}
+h1 .line:nth-child(3)>span{animation-delay:.28s}
+h1 .line:nth-child(4)>span{animation-delay:.42s}
+@keyframes rise{to{transform:translateY(0)}}
+h1 .hl{color:var(--orange);text-shadow:0 0 34px rgba(255,106,0,.45)}
+.hero-lead{margin-top:1.5rem;max-width:33em;font-size:clamp(1rem,1.5vw,1.1rem);color:rgba(255,255,255,.9)}
+.hero-lead strong{color:#fff;background:linear-gradient(transparent 62%,rgba(255,106,0,.55) 62%)}
+.hero-ctas{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2.1rem}
+.btn{display:inline-flex;align-items:center;gap:.6em;text-decoration:none;font-weight:800;padding:1em 1.9em;border-radius:999px;transition:transform .3s var(--ease),box-shadow .3s,background .3s;font-size:1rem}
+.btn .arr{transition:transform .3s var(--ease)}
+.btn:hover .arr{transform:translateX(4px)}
+.btn-primary{background:var(--orange);color:#fff;box-shadow:0 12px 34px rgba(255,106,0,.4)}
+.btn-primary:hover{background:var(--orange-d);transform:translateY(-2px)}
+.btn-ghost{border:1px solid rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{border-color:var(--orange);transform:translateY(-2px)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--orange-d);transform:translateY(-2px)}
+.hero-facts{display:flex;gap:0;flex-wrap:wrap;margin-top:2.4rem;border-top:1px solid var(--line-w)}
+.hero-facts div{padding:.95rem 1.5rem .2rem 0;margin-right:1.5rem}
+.hero-facts b{display:block;font-size:1.42rem;font-weight:900;line-height:1.2}
+.hero-facts b em{font-style:normal;color:var(--orange)}
+.hero-facts span{font-size:.76rem;color:rgba(255,255,255,.72);font-weight:700;letter-spacing:.06em}
+
+/* hero profile mock */
+.mock{position:relative;perspective:1200px}
+.profile{background:#fff;color:var(--ink);border-radius:24px;padding:1.5rem 1.5rem 1.3rem;box-shadow:0 34px 80px rgba(0,0,0,.5);transform:rotateY(-6deg) rotateX(2deg);transition:transform .7s var(--ease)}
+.mock:hover .profile{transform:rotateY(0) rotateX(0)}
+.profile .pinrow{display:flex;align-items:center;gap:.55rem;font-size:.72rem;font-weight:800;letter-spacing:.14em;color:var(--mut)}
+.profile .pin{width:18px;height:18px;flex:none}
+.profile h2{font-size:1.5rem;font-weight:900;line-height:1.35;margin-top:.45rem}
+.profile .meta{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-top:.35rem;font-size:.9rem;font-weight:700}
+.profile .meta .num{font-size:1.15rem;font-weight:900}
+.profile .meta .cnt{color:var(--mut);font-weight:600}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;margin-top:.9rem}
+.chips span{font-size:.74rem;font-weight:800;border:1px solid var(--line);border-radius:999px;padding:.28em .85em;background:var(--paper)}
+.chips span.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.review{border-top:1px solid var(--line);margin-top:1.05rem;padding-top:1rem}
+.review .who{display:flex;align-items:center;gap:.6rem;font-size:.82rem;font-weight:800}
+.avatar{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--orange),var(--amber));color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:900;flex:none}
+.review .who time{margin-left:auto;color:var(--mut);font-weight:600;font-size:.74rem}
+.review p{font-size:.92rem;margin-top:.45rem;line-height:1.65}
+.reply{margin-top:.7rem;background:var(--paper2);border-left:4px solid var(--orange);border-radius:0 14px 14px 0;padding:.75rem .95rem;font-size:.88rem;line-height:1.65}
+.reply b{display:block;font-size:.74rem;letter-spacing:.1em;color:var(--orange-d);margin-bottom:.2rem}
+.float-badge{position:absolute;background:var(--ink2);color:#fff;border:1px solid var(--line-w);border-radius:16px;padding:.7rem 1rem;font-size:.8rem;font-weight:800;box-shadow:0 20px 44px rgba(0,0,0,.45);z-index:3}
+.float-badge small{display:block;font-size:.68rem;color:var(--amber);letter-spacing:.14em}
+.badge-a{top:-22px;right:6px;animation:floaty 5s ease-in-out infinite}
+.badge-b{bottom:-24px;left:-8px;animation:floaty 6s ease-in-out infinite reverse}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.mock-note{margin-top:2.9rem;font-size:.72rem;color:rgba(255,255,255,.6);text-align:right}
+
+/* marquee */
+.marquee{background:var(--orange);color:#fff;overflow:hidden;padding:.72rem 0}
+.marquee-track{display:flex;gap:2.6rem;width:max-content;animation:scrollx 26s linear infinite;font-weight:900;letter-spacing:.12em;font-size:.92rem;white-space:nowrap}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:clamp(4rem,9vh,6.5rem) 0}
+.sec-head{max-width:46em;margin-bottom:2.8rem}
+.sec-kicker{font-size:.76rem;color:var(--orange-d);margin-bottom:.9rem}
+h2.sec-title{font-size:clamp(1.8rem,4vw,2.9rem);line-height:1.32;font-weight:900}
+h2.sec-title .hl{color:var(--orange)}
+.sec-lead{margin-top:1.1rem;color:var(--mut);font-size:1.02rem}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
+
+/* worries */
+.worry-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.worry{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.4rem;transition:transform .45s var(--ease),box-shadow .45s}
+.worry:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(16,18,22,.12)}
+.worry .no{font-size:.72rem;color:var(--orange-d);margin-bottom:.8rem}
+.worry h3{font-size:1.08rem;font-weight:900;line-height:1.5;margin-bottom:.55rem}
+.worry p{font-size:.9rem;color:var(--mut)}
+.worry .bubble{margin-top:1rem;background:var(--paper2);border-radius:12px;padding:.65rem .85rem;font-size:.82rem;line-height:1.6}
+.worry .bubble .stars{font-size:.8rem}
+
+/* services */
+.dark{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.dark::before{content:"SERVICE";position:absolute;top:1.2rem;right:-.2em;font-family:"Helvetica Neue",Arial,sans-serif;font-weight:900;font-size:clamp(4rem,11vw,9rem);letter-spacing:.04em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.13);pointer-events:none}
+.dark .sec-lead{color:rgba(255,255,255,.75)}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;position:relative}
+.svc{border:1px solid var(--line-w);border-radius:var(--radius);padding:2rem 1.9rem;background:linear-gradient(160deg,rgba(255,255,255,.05),transparent 55%);transition:border-color .4s,transform .45s var(--ease)}
+.svc:hover{border-color:var(--orange);transform:translateY(-5px)}
+.svc .no{font-size:.74rem;color:var(--amber);margin-bottom:.9rem}
+.svc h3{font-size:1.35rem;font-weight:900;line-height:1.45;margin-bottom:.7rem}
+.svc p{color:rgba(255,255,255,.82);font-size:.95rem}
+.svc ul{list-style:none;margin-top:1.05rem;display:grid;gap:.42rem;font-size:.9rem;color:rgba(255,255,255,.88)}
+.svc li{padding-left:1.25em;position:relative}
+.svc li::before{content:"";position:absolute;left:0;top:.52em;width:.5em;height:.5em;background:var(--orange);box-shadow:0 0 10px rgba(255,106,0,.7)}
+
+/* reply demo tabs */
+.demo{margin-top:3rem;border:1px solid var(--line-w);border-radius:24px;padding:1.8rem;position:relative;background:rgba(255,255,255,.03)}
+.demo h3{font-size:1.15rem;font-weight:900;margin-bottom:1.1rem}
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.tab{font:inherit;font-weight:800;font-size:.86rem;color:#fff;background:transparent;border:1px solid var(--line-w);border-radius:999px;padding:.55em 1.25em;cursor:pointer;transition:.3s}
+.tab:hover{border-color:var(--orange)}
+.tab[aria-selected="true"]{background:var(--orange);border-color:var(--orange)}
+.demo-panel{display:none}
+.demo-panel.on{display:block;animation:fadein .5s var(--ease)}
+@keyframes fadein{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.demo-card{background:#fff;color:var(--ink);border-radius:16px;padding:1.3rem 1.4rem}
+.demo-card .who{display:flex;align-items:center;gap:.6rem;font-size:.84rem;font-weight:800;flex-wrap:wrap}
+.demo-card p{font-size:.94rem;margin-top:.5rem}
+.demo-note{margin-top:1rem;font-size:.8rem;color:rgba(255,255,255,.65)}
+
+/* report */
+.report-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:3rem;align-items:start}
+.report-points{display:grid;gap:1.15rem;margin-top:.4rem}
+.rpoint{display:flex;gap:1rem}
+.rpoint .ic{width:40px;height:40px;flex:none;border-radius:12px;background:var(--ink);color:var(--amber);display:grid;place-items:center;font-weight:900}
+.rpoint h3{font-size:1rem;font-weight:900}
+.rpoint p{font-size:.9rem;color:var(--mut)}
+.sheet{background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:0 30px 70px rgba(16,18,22,.14);overflow:hidden;transform:rotate(.6deg);transition:transform .6s var(--ease)}
+.sheet:hover{transform:rotate(0)}
+.sheet-head{background:var(--ink);color:#fff;padding:1.3rem 1.6rem;display:flex;align-items:flex-end;gap:1rem;flex-wrap:wrap}
+.sheet-head .t1{font-size:.68rem;color:var(--amber)}
+.sheet-head .t2{font-size:1.3rem;font-weight:900;line-height:1.35}
+.sheet-head .when{margin-left:auto;text-align:right;font-size:.8rem;color:rgba(255,255,255,.75);font-weight:700}
+.sheet-body{padding:1.5rem 1.6rem 1.6rem;display:grid;gap:1.35rem}
+.sheet h4{font-size:.8rem;letter-spacing:.14em;color:var(--orange-d);margin-bottom:.55rem;font-weight:900}
+.summary3{display:grid;gap:.35rem;font-size:.95rem;font-weight:700}
+.summary3 li{list-style:none;padding-left:1.2em;position:relative}
+.summary3 li::before{content:"";position:absolute;left:0;top:.5em;width:.45em;height:.45em;background:var(--orange)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem}
+.kpi{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:.8rem .85rem}
+.kpi b{display:block;font-size:1.3rem;font-weight:900;line-height:1.25}
+.kpi b em{font-style:normal;color:var(--orange-d);font-size:.85rem}
+.kpi span{font-size:.72rem;color:var(--mut);font-weight:700;line-height:1.45;display:block}
+.voice{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.voice div{border-radius:14px;padding:.9rem 1rem;font-size:.88rem;line-height:1.65}
+.voice .good{background:#fdf3e7}
+.voice .care{background:var(--paper2)}
+.voice b{display:block;font-size:.76rem;letter-spacing:.1em;margin-bottom:.3rem}
+table.cmp{width:100%;border-collapse:collapse;font-size:.88rem}
+table.cmp th,table.cmp td{padding:.55rem .6rem;text-align:right;border-bottom:1px solid var(--line)}
+table.cmp th:first-child,table.cmp td:first-child{text-align:left}
+table.cmp thead th{font-size:.74rem;color:var(--mut);letter-spacing:.06em}
+table.cmp tr.me{background:#fdf3e7;font-weight:900}
+table.cmp tr.me td:first-child{color:var(--orange-d)}
+.next-one{background:var(--ink);color:#fff;border-radius:14px;padding:1rem 1.15rem;font-size:.92rem}
+.next-one b{color:var(--amber)}
+.sheet-note{font-size:.74rem;color:var(--mut)}
+
+/* price */
+.price-sec{background:var(--paper2)}
+.price-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:1.2rem;align-items:stretch}
+.price-main{background:var(--ink);color:#fff;border-radius:28px;padding:2.6rem 2.4rem;position:relative;overflow:hidden}
+.price-main::after{content:"14,800";position:absolute;right:-.15em;bottom:-.32em;font-family:"Helvetica Neue",Arial,sans-serif;font-weight:900;font-size:8.5rem;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.14);pointer-events:none}
+.price-main .cap{font-size:.78rem;color:var(--amber)}
+.price-num{font-size:clamp(4.2rem,9vw,7rem);font-weight:900;line-height:1.05;letter-spacing:-.01em}
+.price-num small{font-size:1.3rem;font-weight:800}
+.price-num .per{font-size:1rem;color:rgba(255,255,255,.75);font-weight:700}
+.price-main p{color:rgba(255,255,255,.85);max-width:30em;position:relative;z-index:1}
+.price-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.4rem;position:relative;z-index:1}
+.price-tags span{border:1px solid var(--line-w);border-radius:999px;padding:.4em 1.05em;font-size:.82rem;font-weight:800}
+.price-tags span.on{background:var(--orange);border-color:var(--orange)}
+.price-side{display:grid;gap:1.2rem}
+.price-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:1.7rem 1.8rem}
+.price-card h3{font-size:1.05rem;font-weight:900;margin-bottom:.45rem}
+.price-card .big{font-size:2rem;font-weight:900;line-height:1.3}
+.price-card .big em{font-style:normal;color:var(--orange-d)}
+.price-card p{font-size:.9rem;color:var(--mut)}
+.price-note{margin-top:1.2rem;font-size:.82rem;color:var(--mut)}
+
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.7rem 1.45rem;position:relative}
+.step .no{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:900;font-size:2.4rem;color:transparent;-webkit-text-stroke:1.5px var(--orange);line-height:1}
+.step h3{font-size:1.05rem;font-weight:900;margin:.8rem 0 .5rem;line-height:1.5}
+.step p{font-size:.9rem;color:var(--mut)}
+.step .tag{display:inline-block;margin-top:.9rem;font-size:.74rem;font-weight:900;background:var(--paper2);border-radius:999px;padding:.3em .9em}
+.step .tag.on{background:var(--orange);color:#fff}
+
+/* faq */
+.faq{max-width:820px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:900;font-size:1.02rem;padding:1.25rem 2.2rem 1.25rem 0;position:relative;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:.2rem;top:50%;transform:translateY(-50%);font-size:1.5rem;color:var(--orange);transition:transform .35s var(--ease)}
+details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+details p{padding:0 0 1.35rem;color:var(--mut);font-size:.95rem;max-width:44em}
+
+/* cta */
+.cta{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;inset:0;background:radial-gradient(680px 420px at 88% 0%,rgba(255,106,0,.32),transparent 62%)}
+.cta-in{position:relative;z-index:1;text-align:left}
+.cta h2{font-size:clamp(2rem,5vw,3.6rem);font-weight:900;line-height:1.3}
+.cta h2 .hl{color:var(--orange)}
+.cta p{margin-top:1.1rem;color:rgba(255,255,255,.85);max-width:38em}
+.cta-btns{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2.2rem}
+.cta .tel{font-size:1.05rem}
+.operator{margin-top:3rem;border-top:1px solid var(--line-w);padding-top:1.6rem;display:flex;gap:2.4rem;flex-wrap:wrap;font-size:.88rem;color:rgba(255,255,255,.8)}
+.operator b{color:#fff}
+footer{background:var(--ink);color:rgba(255,255,255,.6);font-size:.78rem;padding:1.4rem 0 6.5rem;border-top:1px solid var(--line-w)}
+footer .wrap{display:flex;gap:1.4rem;flex-wrap:wrap;justify-content:space-between}
+
+/* mobile bar */
+.mobilebar{display:none}
+@media(max-width:640px){
+  .mobilebar{display:grid;grid-template-columns:1fr 1.35fr;gap:.6rem;position:fixed;left:0;right:0;bottom:0;z-index:120;padding:.65rem .8rem calc(.65rem + env(safe-area-inset-bottom));background:rgba(16,18,22,.96);backdrop-filter:blur(10px)}
+  .mobilebar a{text-align:center;text-decoration:none;font-weight:900;font-size:.92rem;padding:.85em .5em;border-radius:999px}
+  .mobilebar .call{border:1px solid rgba(255,255,255,.45);color:#fff}
+  .mobilebar .sample{background:var(--orange);color:#fff}
+}
+
+@media(max-width:980px){
+  nav.main{display:none}
+  .hero-grid{grid-template-columns:1fr;gap:3.4rem}
+  .worry-grid{grid-template-columns:repeat(2,1fr)}
+  .svc-grid{grid-template-columns:1fr}
+  .report-wrap{grid-template-columns:1fr}
+  .price-grid{grid-template-columns:1fr}
+  .flow{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px){
+  .hd-cta{display:none}
+  .bizbar{margin-top:76px}
+  .bizbar a{font-size:.74rem;padding:.4em .8em}
+  .worry-grid{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .voice{grid-template-columns:1fr}
+  .hero-facts div{margin-right:1rem;padding-right:1rem}
+  .badge-b{left:0}
+  .sheet-body{padding:1.25rem 1.1rem 1.35rem}
+  table.cmp{font-size:.8rem}
+  table.cmp th,table.cmp td{padding:.5rem .35rem}
+  .price-main{padding:2rem 1.5rem}
+  .demo{padding:1.3rem 1.1rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+  h1 .line>span{transform:none}
+  .marquee-track{animation:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+
+<header>
+  <div class="wrap hd-in">
+    <a class="logo" href="../" aria-label="ELATOWA トップへ">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#fff"/><rect x="14" y="12" width="10" height="40" fill="#ff6a00"/><rect x="30" y="12" width="20" height="10" fill="#101216"/><rect x="30" y="27" width="14" height="8" fill="#101216"/><rect x="30" y="42" width="20" height="10" fill="#101216"/></svg>
+      ELATOWA <small>エラトワ</small>
+    </a>
+    <nav class="main" aria-label="ページ内メニュー">
+      <a href="#service">できること</a>
+      <a href="#report">月次レポート</a>
+      <a href="#price">料金</a>
+      <a href="#flow">流れ</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="hd-cta" href="#contact">無料サンプルを相談</a>
+  </div>
+</header>
+
+<div class="bizbar" aria-label="ELATOWAの事業">
+  <div class="wrap">
+    <a href="../">見積フォローツール</a>
+    <a href="../homepage/">ホームページ作り替え</a>
+    <a href="../ugc/">中高年UGC動画</a>
+    <a href="./" aria-current="page">口コミ・Googleマップ管理</a>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- hero -->
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="hero-kicker en"><span class="bar" aria-hidden="true"></span>Google Map Management</p>
+      <h1>
+        <span class="line"><span>宿の運営は、</span></span>
+        <span class="line"><span>そのままに。</span></span>
+        <span class="line"><span><span class="hl">Googleマップ</span>の</span></span>
+        <span class="line"><span>管理は、私たちに。</span></span>
+      </h1>
+      <p class="hero-lead">予約・来店前のお客様が最初に見るのは、Googleマップの口コミと写真です。日本語・外国語の口コミ返信から、施設情報の整備、毎月のレポートまで。旅館・民宿・小規模ホテルと観光地のお店の<strong>外部Web担当者</strong>として、魅力が伝わる状態を保ちます。</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#contact">無料サンプルを受け取る <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#report">月次レポート見本を見る</a>
+      </div>
+      <div class="hero-facts">
+        <div><b><em>14,800</em>円</b><span>月額一律（税別）</span></div>
+        <div><b>初期<em>0</em>円</b><span>はじめやすい</span></div>
+        <div><b>縛り<em>なし</em></b><span>最低契約期間なし</span></div>
+        <div><b>14日<em>4,980</em>円</b><span>お試しあり</span></div>
+      </div>
+    </div>
+
+    <div class="mock">
+      <div class="float-badge badge-a"><small>FOREIGN REVIEWS</small>外国語口コミにも、その言語で返信</div>
+      <div class="profile" role="img" aria-label="Googleマップの施設ページと口コミ返信のイメージ">
+        <p class="pinrow">
+          <svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="#ff6a00"/></svg>
+          GOOGLE MAPS
+        </p>
+        <h2>山の湯旅館</h2>
+        <p class="meta"><span class="num">4.3</span><span class="stars" aria-hidden="true">★★★★<span class="off">★</span></span><span class="cnt">口コミ128件</span></p>
+        <div class="chips"><span class="on">温泉</span><span>駐車場あり</span><span>朝食付き</span><span>英語案内あり</span></div>
+        <div class="review">
+          <p class="who"><span class="avatar" aria-hidden="true">S</span>Sarah M. <span class="stars" aria-hidden="true">★★★★★</span><time>2日前</time></p>
+          <p>The open-air bath was wonderful. It was a little hard to find the entrance from the station, though.</p>
+          <div class="reply"><b>オーナーからの返信</b>Thank you for staying with us, Sarah. We are glad you enjoyed the open-air bath. We have added clearer directions from the station to our listing — we hope to welcome you again.</div>
+        </div>
+      </div>
+      <div class="float-badge badge-b"><small>MONTHLY REPORT</small>毎月、競合比較つきレポート</div>
+      <p class="mock-note">※画面はイメージです。施設名・数値は架空のものです。</p>
+    </div>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>口コミ返信</span><span>外国語対応</span><span>写真・施設情報の整備</span><span>月次レポート</span><span>競合比較</span><span>低評価への丁寧な対応</span>
+    <span>口コミ返信</span><span>外国語対応</span><span>写真・施設情報の整備</span><span>月次レポート</span><span>競合比較</span><span>低評価への丁寧な対応</span>
+  </div>
+</div>
+
+<!-- worries -->
+<section id="worry">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-kicker en"><span class="bar" aria-hidden="true"></span>Worries</p>
+      <h2 class="sec-title">お客様は見ているのに、<br><span class="hl">手入れが止まっていませんか。</span></h2>
+      <p class="sec-lead">現場が忙しいほど、Googleマップは後回しになります。でも、予約や来店を決めるお客様は、まさにそこを見ています。</p>
+    </div>
+    <div class="worry-grid">
+      <article class="worry reveal">
+        <p class="no en">01</p>
+        <h3>未返信の口コミが<br>溜まっている</h3>
+        <p>「あとで返そう」が積み重なって数十件。好意的な口コミほど、返信がないと次のお客様に伝わりません。</p>
+        <p class="bubble"><span class="stars" aria-hidden="true">★★★★★</span><br>朝食が最高でした。また来ます！<br><span style="color:var(--mut)">― 返信なし（3か月前）</span></p>
+      </article>
+      <article class="worry reveal d1">
+        <p class="no en">02</p>
+        <h3>外国語の口コミに<br>返せない</h3>
+        <p>インバウンドのお客様は増えているのに、英語・中国語・韓国語の口コミは読むだけで精一杯。返信はその言語で返すのが一番伝わります。</p>
+        <p class="bubble"><span class="stars" aria-hidden="true">★★★★<span class="off">★</span></span><br>Great stay! Parking was a bit confusing.<br><span style="color:var(--mut)">― 返信なし</span></p>
+      </article>
+      <article class="worry reveal d2">
+        <p class="no en">03</p>
+        <h3>写真や情報が<br>古いまま</h3>
+        <p>何年も前の写真、変わった営業時間、駐車場や料金の案内不足。実際の魅力が、画面の上では伝わっていないことがあります。</p>
+        <p class="bubble">営業時間・定休日・駐車場・支払い方法<br><span style="color:var(--mut)">― 最終確認はいつですか？</span></p>
+      </article>
+      <article class="worry reveal d3">
+        <p class="no en">04</p>
+        <h3>低評価にどう返すか<br>分からない</h3>
+        <p>厳しい口コミに感情的に返すと逆効果。かといって放置も不安。事実を確認してから、丁寧に返す手順が必要です。</p>
+        <p class="bubble"><span class="stars" aria-hidden="true">★★<span class="off">★★★</span></span><br>待ち時間が長くて残念でした。<br><span style="color:var(--mut)">― どう返せばいい？</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- service -->
+<section class="dark" id="service">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-kicker en"><span class="bar" aria-hidden="true"></span>Service</p>
+      <h2 class="sec-title">返信だけではありません。<br><span class="hl">外部Web担当者</span>として管理します。</h2>
+      <p class="sec-lead">店主様に新しいアプリを覚えていただく必要はありません。確認はLINEやメールで済む形にし、日常の管理はこちらで引き受けます。</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc reveal">
+        <p class="no en">01 / Reply</p>
+        <h3>口コミへの返信</h3>
+        <p>新着口コミに、内容に触れた返信を投稿します。定型文の使い回しはしません。</p>
+        <ul>
+          <li>高評価には、褒めていただいた点に触れて感謝を</li>
+          <li>低評価は反論せず、事実確認をしてから返信</li>
+          <li>返金や補償など、店主様の判断が要る内容は勝手に約束しない</li>
+        </ul>
+      </article>
+      <article class="svc reveal d1">
+        <p class="no en">02 / Languages</p>
+        <h3>外国語口コミへの対応</h3>
+        <p>外国人のお客様からの口コミには、その言語でお返事します。日本語訳も添えてご報告します。</p>
+        <ul>
+          <li>英語・中国語・韓国語などに対応</li>
+          <li>外国人のお客様が困っている点をレポートで共有</li>
+          <li>施設の短い外国語説明も整えます</li>
+        </ul>
+      </article>
+      <article class="svc reveal">
+        <p class="no en">03 / Listing</p>
+        <h3>写真・施設情報の整備</h3>
+        <p>予約・来店前のお客様が気にする情報を、最新で安心できる状態に保ちます。</p>
+        <ul>
+          <li>営業時間・定休日・駐車場・支払い方法の確認</li>
+          <li>写真の追加・並び替え、古い写真の差し替え提案</li>
+          <li>説明文の書き直し、季節のお知らせ投稿</li>
+        </ul>
+      </article>
+      <article class="svc reveal d1">
+        <p class="no en">04 / Report</p>
+        <h3>月次レポート</h3>
+        <p>毎月1枚のレポートで、今月の状況と来月の提案をお届けします。口コミが来なかった月もお送りします。</p>
+        <ul>
+          <li>口コミと評価、褒められた点と気になる声</li>
+          <li>近くの競合3店との比較</li>
+          <li>来月の改善提案は1つだけ。店主様の作業は最小限に</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="demo reveal">
+      <h3><span class="bar" aria-hidden="true"></span>返信のイメージ（タップで切り替え）</h3>
+      <div class="tabs" role="tablist" aria-label="返信例の切り替え">
+        <button class="tab" role="tab" id="tab-ja" aria-selected="true" aria-controls="panel-ja">日本語の高評価</button>
+        <button class="tab" role="tab" id="tab-en" aria-selected="false" aria-controls="panel-en">外国語の口コミ</button>
+        <button class="tab" role="tab" id="tab-low" aria-selected="false" aria-controls="panel-low">低評価への返信</button>
+      </div>
+      <div class="demo-panel on" role="tabpanel" id="panel-ja" aria-labelledby="tab-ja">
+        <div class="demo-card">
+          <p class="who"><span class="avatar" aria-hidden="true">田</span>田中様 <span class="stars" aria-hidden="true">★★★★★</span></p>
+          <p>露天風呂からの景色が素晴らしく、朝食の焼き魚も絶品でした。スタッフの方の対応も丁寧で、また来たい宿です。</p>
+          <div class="reply"><b>返信例</b>田中様、ご宿泊と温かいお言葉をありがとうございます。露天風呂と朝食をお楽しみいただけて、スタッフ一同うれしく思います。季節ごとに景色も献立も変わりますので、また違う季節にもぜひお越しください。</div>
+        </div>
+      </div>
+      <div class="demo-panel" role="tabpanel" id="panel-en" aria-labelledby="tab-en">
+        <div class="demo-card">
+          <p class="who"><span class="avatar" aria-hidden="true">L</span>Li Wei <span class="stars" aria-hidden="true">★★★★<span class="off">★</span></span></p>
+          <p>房间很干净，温泉也很好。只是从车站走过来时，入口不太好找。</p>
+          <div class="reply"><b>返信例（同じ言語で）</b>感谢您的入住和评价。很高兴您喜欢我们的温泉。关于入口不好找的问题，我们已经在地图页面上补充了从车站出发的路线说明。期待您再次光临。</div>
+        </div>
+      </div>
+      <div class="demo-panel" role="tabpanel" id="panel-low" aria-labelledby="tab-low">
+        <div class="demo-card">
+          <p class="who"><span class="avatar" aria-hidden="true">佐</span>佐藤様 <span class="stars" aria-hidden="true">★★<span class="off">★★★</span></span></p>
+          <p>チェックインに30分も待たされました。事前に案内がほしかったです。</p>
+          <div class="reply"><b>返信例（事実確認のうえで）</b>佐藤様、このたびはチェックインで長くお待たせし、申し訳ございませんでした。当日は到着が重なり、ご案内が遅れてしまいました。混雑が見込まれる日は、事前に目安をお知らせできるよう受付の手順を見直します。貴重なご指摘をありがとうございました。</div>
+        </div>
+      </div>
+      <p class="demo-note">※いずれも架空の口コミに対する返信例です。低評価は、店主様に事実を確認してから返信します。</p>
+    </div>
+  </div>
+</section>
+
+<!-- report -->
+<section id="report">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-kicker en"><span class="bar" aria-hidden="true"></span>Monthly Report</p>
+      <h2 class="sec-title">毎月届くレポートが、<br><span class="hl">続ける理由</span>になります。</h2>
+      <p class="sec-lead">「今月、何をしてくれたのか」「お客様にどう見えているのか」「近くの宿と比べてどうか」。1分で読める1枚にまとめます。</p>
+    </div>
+    <div class="report-wrap">
+      <div class="report-points reveal">
+        <div class="rpoint"><span class="ic" aria-hidden="true">1</span><div><h3>今月のまとめ3行</h3><p>忙しい店主様でも、冒頭だけで今月の状況が分かります。</p></div></div>
+        <div class="rpoint"><span class="ic" aria-hidden="true">2</span><div><h3>お客様の声の整理</h3><p>よく褒められた点と、現場では気づきにくい「気になる声」を分けてお伝えします。</p></div></div>
+        <div class="rpoint"><span class="ic" aria-hidden="true">3</span><div><h3>近くの競合3店との比較</h3><p>同じエリアの気になる相手と、評価・口コミ数・返信率を比べます。勝っている点と、次の改善機会が見えます。</p></div></div>
+        <div class="rpoint"><span class="ic" aria-hidden="true">4</span><div><h3>来月の提案は1つだけ</h3><p>やることを増やしません。店主様にお願いするのは、写真を1枚送る程度です。</p></div></div>
+        <div class="rpoint"><span class="ic" aria-hidden="true">5</span><div><h3>口コミ0件の月もお送りします</h3><p>情報の点検結果と競合の動き、季節に合わせた手入れ内容をご報告します。</p></div></div>
+      </div>
+
+      <article class="sheet reveal d1" aria-label="月次レポートの見本">
+        <div class="sheet-head">
+          <div><p class="t1 en">Google Map Monthly Report</p><p class="t2">Googleマップ運用報告書</p></div>
+          <p class="when">山の湯旅館 様<br>2026年11月分</p>
+        </div>
+        <div class="sheet-body">
+          <div>
+            <h4>01　今月のまとめ</h4>
+            <ul class="summary3">
+              <li>新着口コミ8件すべてに返信しました（うち外国語3件）</li>
+              <li>温泉と朝食への評価が特に高い月でした</li>
+              <li>外国人のお客様向けに、駅からの案内を改善します</li>
+            </ul>
+          </div>
+          <div class="kpis">
+            <div class="kpi"><b>4.3<em> ★</em></b><span>総合評価（前月4.2）</span></div>
+            <div class="kpi"><b>8<em> / 8件</em></b><span>新着口コミへの返信</span></div>
+            <div class="kpi"><b>0<em> 件</em></b><span>未返信（契約前38件）</span></div>
+            <div class="kpi"><b>+21<em> %</em></b><span>公式サイトへのクリック</span></div>
+          </div>
+          <div>
+            <h4>02　お客様の声</h4>
+            <div class="voice">
+              <div class="good"><b>評価されている点</b>露天風呂の景色、朝食、スタッフの丁寧な対応</div>
+              <div class="care"><b>改善につながる声</b>外国人のお客様2名から「入口が分かりにくい」との声。案内写真の追加を提案します</div>
+            </div>
+          </div>
+          <div>
+            <h4>03　今月実施した手入れ</h4>
+            <p style="font-size:.92rem">日本語・外国語口コミ8件への返信／過去の未返信12件への対応／施設写真6枚の追加／チェックイン・駐車場情報の修正</p>
+          </div>
+          <div>
+            <h4>04　近隣の宿泊施設との比較（公開情報）</h4>
+            <table class="cmp">
+              <thead><tr><th>施設</th><th>評価</th><th>口コミ総数</th><th>今月の返信率</th></tr></thead>
+              <tbody>
+                <tr class="me"><td>貴施設</td><td>4.3</td><td>128件</td><td>100%</td></tr>
+                <tr><td>旅館A</td><td>4.4</td><td>210件</td><td>80%</td></tr>
+                <tr><td>旅館B</td><td>4.2</td><td>156件</td><td>60%</td></tr>
+                <tr><td>旅館C</td><td>4.3</td><td>98件</td><td>40%</td></tr>
+              </tbody>
+            </table>
+            <p style="font-size:.9rem;margin-top:.7rem">近隣3施設より丁寧な口コミ対応ができています。一方、客室と入口の案内写真には、さらに魅力を伝えられる余地があります。</p>
+          </div>
+          <div class="next-one"><b>来月の提案：</b>入口と駐車場の写真を追加し、外国人のお客様にも分かりやすい案内に整えます。お写真を1枚ずつお送りいただければ、掲載はこちらで行います。</div>
+          <p class="sheet-note">※この見本の施設名・数値はすべて架空データです。表示回数やクリック数は実際の予約・来店数ではありません。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- price -->
+<section class="price-sec" id="price">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-kicker en"><span class="bar" aria-hidden="true"></span>Price</p>
+      <h2 class="sec-title">料金は、業種を問わず<br><span class="hl">一律</span>です。</h2>
+      <p class="sec-lead">旅館でも飲食店でも同じ料金。プラン選びで迷う必要はありません。</p>
+    </div>
+    <div class="price-grid">
+      <div class="price-main reveal">
+        <p class="cap en">Monthly / 一律料金</p>
+        <p class="price-num"><span data-count="14800">14,800</span><small>円</small> <span class="per">/ 月（税別）</span></p>
+        <p>口コミ返信（外国語対応含む）、写真・施設情報の整備、競合比較つき月次レポートまで含みます。</p>
+        <div class="price-tags">
+          <span class="on">初期費用0円</span><span>最低契約期間なし</span><span>全国・オンライン対応</span>
+        </div>
+      </div>
+      <div class="price-side">
+        <div class="price-card reveal d1">
+          <h3>まずはお試し</h3>
+          <p class="big">14日間 <em>4,980円</em><span style="font-size:.85rem;color:var(--mut)">（税別）</span></p>
+          <p>実際の返信と情報整備を体験いただけます。お試し後に自動で本契約へ移行することはありません。継続するかどうかは、その時点でお決めください。</p>
+        </div>
+        <div class="price-card reveal d2">
+          <h3>無料サンプル</h3>
+          <p class="big"><em>0円</em></p>
+          <p>貴施設の実際の口コミへの返信案3件、Googleマップの改善点3つ、月次レポートの見本をお作りします。ご契約の有無にかかわらず、今後の運営にお役立てください。</p>
+        </div>
+      </div>
+    </div>
+    <p class="price-note reveal">※表示料金は税別です。検索順位、来店数、予約数、売上の増加を保証するサービスではありません。やらせ口コミや、特典と引き換えの口コミ依頼、口コミ削除の保証は行いません。</p>
+  </div>
+</section>
+
+<!-- flow -->
+<section id="flow">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-kicker en"><span class="bar" aria-hidden="true"></span>Flow</p>
+      <h2 class="sec-title">見てから、決められます。</h2>
+      <p class="sec-lead">いきなり契約をお願いすることはありません。完成品を見てからご判断ください。</p>
+    </div>
+    <div class="flow">
+      <article class="step reveal">
+        <p class="no">01</p>
+        <h3>無料サンプル</h3>
+        <p>貴施設のGoogleマップを拝見し、実際の口コミへの返信案3件と改善点3つ、月次レポート見本をお送りします。</p>
+        <span class="tag on">無料・契約不要</span>
+      </article>
+      <article class="step reveal d1">
+        <p class="no">02</p>
+        <h3>14日間のお試し</h3>
+        <p>4,980円（税別）で、実際の返信と情報整備を行います。対応の質と進め方をご確認ください。</p>
+        <span class="tag">自動移行なし</span>
+      </article>
+      <article class="step reveal d2">
+        <p class="no">03</p>
+        <h3>権限のご共有</h3>
+        <p>パスワードはお預かりしません。Googleビジネスプロフィールの管理者招待で対応します。オーナーは店主様のままです。</p>
+        <span class="tag">パスワード不要</span>
+      </article>
+      <article class="step reveal d3">
+        <p class="no">04</p>
+        <h3>毎月の管理とレポート</h3>
+        <p>口コミ返信と情報の手入れを続け、毎月レポートをお届けします。解約時は権限を外していただくだけです。</p>
+        <span class="tag">縛りなし</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- faq -->
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-kicker en"><span class="bar" aria-hidden="true"></span>FAQ</p>
+      <h2 class="sec-title">よくあるご質問</h2>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>パスワードを渡す必要がありますか？</summary>
+        <p>いいえ。Googleアカウントのパスワードはお預かりしません。Googleビジネスプロフィールの「管理者」として招待していただく形で対応し、オーナー権限は店主様のままです。解約時は、管理者から外していただくだけで権限は戻ります。</p>
+      </details>
+      <details>
+        <summary>解約はいつでもできますか？</summary>
+        <p>はい。最低契約期間はありません。合わないと感じたら、いつでも解約いただけます。お試し期間の後に自動で本契約へ移行することもありません。</p>
+      </details>
+      <details>
+        <summary>低評価の口コミにはどう対応しますか？</summary>
+        <p>反論する返信はしません。内容によっては、まず店主様に事実を確認してから返信案をお作りします。返金や補償など、店主様の判断が必要な約束を勝手に書くことはありません。</p>
+      </details>
+      <details>
+        <summary>外国語はどの言語に対応できますか？</summary>
+        <p>英語・中国語・韓国語を中心に対応します。口コミが書かれた言語で返信し、月次レポートでは日本語訳と傾向もお伝えします。その他の言語もご相談ください。</p>
+      </details>
+      <details>
+        <summary>口コミが来ない月はどうなりますか？</summary>
+        <p>月次レポートは毎月お送りします。口コミがなかった月は、施設情報の点検結果、近くの競合の動き、季節に合わせた写真や案内の手入れ内容をご報告します。</p>
+      </details>
+      <details>
+        <summary>検索順位や予約数は上がりますか？</summary>
+        <p>順位や来店・予約・売上の増加を保証することはできません。私たちがお約束するのは、口コミへの丁寧な返信と、施設情報を最新で魅力が伝わる状態に保ち続けることです。やらせ口コミ、特典と引き換えの口コミ依頼、口コミ削除の保証も行いません。</p>
+      </details>
+      <details>
+        <summary>飲食店でも依頼できますか？</summary>
+        <p>はい。旅館・民宿・小規模ホテルを中心に、観光地の飲食店など、Googleマップの口コミが集まるお店が対象です。料金は業種を問わず月額14,800円（税別）一律です。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- cta -->
+<section class="cta" id="contact">
+  <div class="wrap cta-in">
+    <p class="sec-kicker en" style="color:var(--amber)"><span class="bar" aria-hidden="true"></span>Free Sample</p>
+    <h2 class="reveal">まずは、貴施設専用の<br><span class="hl">無料サンプル</span>から。</h2>
+    <p class="reveal d1">実際の口コミへの返信案3件、Googleマップの改善点3つ、月次レポートの見本をお作りします。見てから決められますので、お気軽にご相談ください。全国・オンラインで対応します。</p>
+    <div class="cta-btns reveal d2">
+      <a class="btn btn-primary" href="mailto:elatowa.info@gmail.com?subject=%E7%84%A1%E6%96%99%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%E3%81%AE%E7%9B%B8%E8%AB%87%EF%BC%88%E5%8F%A3%E3%82%B3%E3%83%9F%E3%83%BBGoogle%E3%83%9E%E3%83%83%E3%83%97%E7%AE%A1%E7%90%86%EF%BC%89&amp;body=%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%9A%0A%E6%96%BD%E8%A8%AD%E5%90%8D%EF%BC%88%E5%BA%97%E5%90%8D%EF%BC%89%EF%BC%9A%0AGoogle%E3%83%9E%E3%83%83%E3%83%97%E3%81%AEURL%EF%BC%88%E5%88%86%E3%81%8B%E3%82%8C%E3%81%B0%EF%BC%89%EF%BC%9A%0A%E3%81%94%E7%9B%B8%E8%AB%87%E5%86%85%E5%AE%B9%EF%BC%9A%E7%84%A1%E6%96%99%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82">メールで無料サンプルを相談 <span class="arr" aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost tel" href="tel:08064489815">電話 080-6448-9815</a>
+    </div>
+    <div class="operator">
+      <span><b>ELATOWA（エラトワ）</b></span>
+      <span>代表　前原 利城</span>
+      <span>電話　<a href="tel:08064489815">080-6448-9815</a></span>
+      <span>メール　<a href="mailto:elatowa.info@gmail.com">elatowa.info@gmail.com</a></span>
+      <span>全国・オンライン対応</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© ELATOWA</span>
+    <span>表示料金は税別です。画面・レポート見本の数値は架空データです。</span>
+  </div>
+</footer>
+
+<nav class="mobilebar" aria-label="お問い合わせ">
+  <a class="call" href="tel:08064489815">電話する</a>
+  <a class="sample" href="#contact">無料サンプルを相談</a>
+</nav>
+
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* scroll reveal */
+  var els = document.querySelectorAll(".reveal");
+  if (reduced || !("IntersectionObserver" in window)) {
+    els.forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, {threshold: .05, rootMargin: "0px 0px -4% 0px"});
+    els.forEach(function(el){ io.observe(el); });
+  }
+
+  /* tabs */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+  function selectTab(tab){
+    tabs.forEach(function(t){
+      var on = t === tab;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      var panel = document.getElementById(t.getAttribute("aria-controls"));
+      if (panel) panel.classList.toggle("on", on);
+    });
+  }
+  tabs.forEach(function(tab, i){
+    tab.addEventListener("click", function(){ selectTab(tab); });
+    tab.addEventListener("keydown", function(ev){
+      var next = null;
+      if (ev.key === "ArrowRight") next = tabs[(i + 1) % tabs.length];
+      if (ev.key === "ArrowLeft") next = tabs[(i - 1 + tabs.length) % tabs.length];
+      if (next) { ev.preventDefault(); selectTab(next); next.focus(); }
+    });
+  });
+
+  /* price count-up */
+  var num = document.querySelector("[data-count]");
+  if (num && !reduced && "IntersectionObserver" in window) {
+    var target = parseInt(num.getAttribute("data-count"), 10);
+    var done = false;
+    var io2 = new IntersectionObserver(function(entries){
+      if (!entries[0].isIntersecting || done) return;
+      done = true; io2.disconnect();
+      var start = null, dur = 1100;
+      function tick(ts){
+        if (!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        num.textContent = Math.round(target * eased).toLocaleString("ja-JP");
+        if (p < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    }, {threshold: .4});
+    io2.observe(num);
+  }
+})();
+</script>
+</body>
+</html>
