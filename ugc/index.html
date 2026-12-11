@@ -151,6 +151,12 @@
     .btn{width:100%;text-align:center}
     table.script th:nth-child(2),table.script td:nth-child(2){display:none}
   }
+  .business-bar{border-top:1px solid var(--line);background:var(--soft)}
+  .business-links{display:flex;gap:8px;overflow-x:auto;padding:9px 0;scrollbar-width:none}
+  .business-links::-webkit-scrollbar{display:none}
+  .business-links a{flex:1 0 auto;text-align:center;text-decoration:none;font-size:13px;font-weight:700;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--brown-dark);white-space:nowrap}
+  .business-links a:hover{border-color:var(--brown)}
+  .business-links a[aria-current="page"]{background:#ff6a00;border-color:#ff6a00;color:#fff}
 </style>
 </head>
 <body>
@@ -160,6 +166,11 @@
     <div class="brand">ELATOWA<span>中高年UGC素材</span></div>
     <a class="header-cta" href="#contact">見本台本を依頼する</a>
   </div>
+  <div class="business-bar"><nav class="wrap business-links" aria-label="ELATOWAの事業">
+    <a href="../">見積フォローツール</a>
+    <a href="../homepage/">ホームページ作り替え</a>
+    <a href="./" aria-current="page">中高年UGC動画</a>
+  </nav></div>
 </header>
 
 <main>
