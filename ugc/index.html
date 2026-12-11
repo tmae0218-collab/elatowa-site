@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELATOWA 中高年UGC素材｜40〜70代の出演者による縦型広告動画素材</title>
+<meta name="description" content="40〜70代の一般出演者が自宅で商品を使い、感想を話す縦型広告動画素材。台本化・出演者手配・撮影指示・編集・広告利用権まで含めてご提供します。">
+<style>
+  :root{
+    --bg:#faf6ef;
+    --surface:#fffdf8;
+    --ink:#3d3229;
+    --muted:#7a6a5c;
+    --brown:#6b4f35;
+    --brown-dark:#4e3823;
+    --accent:#b07d4f;
+    --line:#e5d9c8;
+    --soft:#f3ead9;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic","Noto Sans JP",sans-serif;
+    line-height:1.85;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+  header{
+    border-bottom:1px solid var(--line);
+    background:var(--surface);
+  }
+  .header-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:14px 0;gap:16px;flex-wrap:wrap;
+  }
+  .brand{font-weight:700;letter-spacing:.08em;color:var(--brown-dark);font-size:17px}
+  .brand span{font-weight:400;color:var(--muted);font-size:13px;margin-left:10px;letter-spacing:.02em}
+  .header-cta{
+    display:inline-block;padding:8px 18px;border:1px solid var(--brown);
+    border-radius:999px;color:var(--brown-dark);text-decoration:none;font-size:14px;
+    background:var(--surface);
+  }
+  .header-cta:hover{background:var(--soft)}
+  .hero{padding:64px 0 48px;text-align:left}
+  .hero .eyebrow{
+    color:var(--accent);font-size:13px;font-weight:700;letter-spacing:.18em;
+    margin-bottom:16px;
+  }
+  .hero h1{
+    font-size:clamp(26px,5.2vw,40px);
+    line-height:1.45;color:var(--brown-dark);font-weight:700;
+    margin-bottom:20px;
+  }
+  .hero p.lead{font-size:17px;color:var(--ink);max-width:680px}
+  .hero .note{
+    margin-top:22px;padding:14px 18px;background:var(--soft);
+    border-left:4px solid var(--accent);border-radius:0 8px 8px 0;
+    font-size:14.5px;color:var(--brown-dark);max-width:680px;
+  }
+  .hero-actions{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap}
+  .btn{
+    display:inline-block;padding:14px 30px;border-radius:999px;
+    text-decoration:none;font-weight:700;font-size:15.5px;
+  }
+  .btn-primary{background:var(--brown);color:#fff}
+  .btn-primary:hover{background:var(--brown-dark)}
+  .btn-ghost{border:1px solid var(--brown);color:var(--brown-dark);background:transparent}
+  .btn-ghost:hover{background:var(--soft)}
+  section{padding:52px 0;border-top:1px solid var(--line)}
+  section h2{
+    font-size:clamp(21px,4vw,28px);color:var(--brown-dark);
+    margin-bottom:8px;line-height:1.5;
+  }
+  section .section-lead{color:var(--muted);margin-bottom:28px;max-width:700px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .card{
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:14px;padding:22px 22px 18px;
+  }
+  .card h3{font-size:16.5px;color:var(--brown-dark);margin-bottom:8px}
+  .card p{font-size:14.5px;color:var(--ink)}
+  ul.check{list-style:none}
+  ul.check li{
+    padding:10px 0 10px 30px;position:relative;
+    border-bottom:1px dashed var(--line);font-size:15.5px;
+  }
+  ul.check li:last-child{border-bottom:none}
+  ul.check li::before{
+    content:"✓";position:absolute;left:2px;top:10px;
+    color:var(--accent);font-weight:700;
+  }
+  ul.check li strong{color:var(--brown-dark)}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;counter-reset:step}
+  .step{
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:14px;padding:24px 22px 18px;position:relative;
+  }
+  .step::before{
+    counter-increment:step;content:counter(step);
+    display:inline-flex;align-items:center;justify-content:center;
+    width:34px;height:34px;border-radius:50%;
+    background:var(--brown);color:#fff;font-weight:700;margin-bottom:12px;
+  }
+  .step h3{font-size:16.5px;color:var(--brown-dark);margin-bottom:8px}
+  .step p{font-size:14.5px}
+  .script-box{
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:14px;padding:26px 24px;
+  }
+  .script-box .script-meta{font-size:13.5px;color:var(--muted);margin-bottom:16px}
+  table.script{width:100%;border-collapse:collapse;font-size:14.5px}
+  table.script th,table.script td{
+    text-align:left;vertical-align:top;padding:11px 10px;
+    border-bottom:1px solid var(--line);
+  }
+  table.script th{color:var(--brown-dark);background:var(--soft);white-space:nowrap}
+  table.script td.time{white-space:nowrap;color:var(--muted);font-size:13.5px}
+  .script-note{margin-top:14px;font-size:13px;color:var(--muted)}
+  details{
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:12px;padding:18px 22px;margin-bottom:12px;
+  }
+  details summary{
+    cursor:pointer;font-weight:700;color:var(--brown-dark);
+    font-size:15.5px;list-style:none;
+  }
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"＋";float:right;color:var(--accent);font-weight:700}
+  details[open] summary::after{content:"－"}
+  details p{margin-top:12px;font-size:14.5px}
+  .contact{
+    background:var(--soft);border-radius:16px;padding:36px 28px;text-align:center;
+  }
+  .contact h2{margin-bottom:12px}
+  .contact p{max-width:560px;margin:0 auto 24px;font-size:15.5px}
+  .contact .mail{
+    font-size:17px;font-weight:700;color:var(--brown-dark);
+    word-break:break-all;
+  }
+  footer{
+    border-top:1px solid var(--line);padding:30px 0 44px;
+    color:var(--muted);font-size:13.5px;
+  }
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  @media (max-width:600px){
+    .hero{padding:44px 0 36px}
+    section{padding:40px 0}
+    .btn{width:100%;text-align:center}
+    table.script th:nth-child(2),table.script td:nth-child(2){display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-inner">
+    <div class="brand">ELATOWA<span>中高年UGC素材</span></div>
+    <a class="header-cta" href="#contact">見本台本を依頼する</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <p class="eyebrow">40〜70代の出演者による縦型広告動画素材</p>
+    <h1>買う人と、伝える人の年代が<br>ずれていませんか。</h1>
+    <p class="lead">
+      40〜60代のお客様向けの商材でも、広告動画の出演者は若い世代が中心になりがちです。
+      ELATOWAでは、40〜70代の一般出演者が自宅で実際に商品を使い、感想を話す縦型動画素材を制作します。
+      訴求設計の材料として、御社の設計に合わせて台本化してお渡しします。
+    </p>
+    <p class="note">
+      本サービスは、ELATOWAが新規事業として検証中の取り組みです。
+      そのため、まずは見本台本の無料作成と、お試し1本からのご相談を承っています。
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#contact">見本台本を無料で依頼する</a>
+      <a class="btn btn-ghost" href="#service">提供内容を見る</a>
+    </div>
+  </div>
+
+  <section id="issue">
+    <div class="wrap">
+      <h2>こんな課題はありませんか</h2>
+      <p class="section-lead">中高年向け商材の広告運用で、素材調達の面で起きやすい課題です。</p>
+      <div class="cards">
+        <div class="card">
+          <h3>同世代の出演者が見つからない</h3>
+          <p>UGC出演者の募集は若い世代が中心で、40〜60代の一般出演者を探す経路が限られています。</p>
+        </div>
+        <div class="card">
+          <h3>年代のずれが伝わり方に影響する</h3>
+          <p>買う人と伝える人の年代が離れていると、使用場面や悩みの描写が実感と合いにくくなります。</p>
+        </div>
+        <div class="card">
+          <h3>素材制作の手間が運用を圧迫する</h3>
+          <p>出演者探し、台本、撮影指示、編集、権利処理までを運用の合間に行うのは負担が大きい作業です。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="service">
+    <div class="wrap">
+      <h2>提供内容</h2>
+      <p class="section-lead">
+        30秒前後の縦型動画素材（字幕付き）を、以下の内容を含めてお渡しします。
+        お試し料金は、ご案内の文面をご確認ください。
+      </p>
+      <ul class="check">
+        <li><strong>台本化</strong>：御社の訴求設計に合わせて、冒頭の入り方・使用場面・感想の流れを台本にします</li>
+        <li><strong>出演者手配</strong>：40〜70代の一般出演者を手配し、本人確認と出演同意を取得します</li>
+        <li><strong>撮影指示</strong>：自宅で撮影するための指示書を用意し、画角・音声・明るさの基準をそろえます</li>
+        <li><strong>編集・字幕</strong>：縦型（9:16）に編集し、読みやすい字幕を付けます</li>
+        <li><strong>広告利用権</strong>：納品から3か月間、SNS広告での利用権を含みます（延長のご相談も可能です）</li>
+        <li><strong>PR表記対応</strong>：広告であることが分かる表記に対応した形で納品します</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="wrap">
+      <h2>進め方</h2>
+      <p class="section-lead">いきなり発注いただく前に、判断材料をお渡しします。</p>
+      <div class="steps">
+        <div class="step">
+          <h3>見本台本を無料作成</h3>
+          <p>御社が扱う商材を1つ教えていただき、その商材向けの見本台本を1本、無料で作成します。台本の方向性が合うかどうかを先にご確認ください。</p>
+        </div>
+        <div class="step">
+          <h3>お試し1本を制作</h3>
+          <p>台本が合えば、お試しとして1本を制作します。出演者手配から編集・広告利用権まで含めた形で納品します。</p>
+        </div>
+        <div class="step">
+          <h3>継続のご相談</h3>
+          <p>配信結果を見ながら、訴求違いの撮り分けや月単位の継続制作についてご相談いただけます。無理な継続のご提案はしません。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sample">
+    <div class="wrap">
+      <h2>見本台本の例</h2>
+      <p class="section-lead">生活雑貨を想定した、30秒台本の構成例です。</p>
+      <div class="script-box">
+        <p class="script-meta">想定商材：キッチン用品（架空の例）／出演者：60代女性・自宅のキッチン／尺：約30秒</p>
+        <table class="script">
+          <tr><th>時間</th><th>映像</th><th>セリフ・字幕</th></tr>
+          <tr>
+            <td class="time">0〜4秒</td>
+            <td>出演者がカメラに向かって立つ。手元に商品。</td>
+            <td>「洗い物のあと、水切りかごの周りがいつもびしょびしょで」</td>
+          </tr>
+          <tr>
+            <td class="time">4〜12秒</td>
+            <td>いつもの使い方を実演。排水の様子を手元で映す。</td>
+            <td>「これに替えてから、水がシンクにそのまま流れるようになりました」</td>
+          </tr>
+          <tr>
+            <td class="time">12〜22秒</td>
+            <td>片付けの様子。台拭きでさっと拭く。</td>
+            <td>「拭く場所が減ったので、片付けが少し楽になった気がします」</td>
+          </tr>
+          <tr>
+            <td class="time">22〜30秒</td>
+            <td>出演者が商品を持って一言。商品名の字幕。</td>
+            <td>「キッチンの水回りで困っている方は、一度見てみてください」</td>
+          </tr>
+        </table>
+        <p class="script-note">
+          ※上記は構成の例として作成した架空の台本です。実際の台本は、商材の特性と御社の訴求設計に合わせて作成し、
+          効果効能の断定など、法令に触れる表現は含めません。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>よくある質問</h2>
+      <p class="section-lead">ご相談の前に、気になる点をご確認ください。</p>
+
+      <details>
+        <summary>出演者はどのような方ですか</summary>
+        <p>
+          40〜70代の一般の方です。タレントやインフルエンサーではなく、日常の使用場面をそのまま映すことを前提にしています。
+          出演にあたっては本人確認と、広告利用に関する同意を書面等で取得します。
+        </p>
+      </details>
+
+      <details>
+        <summary>顔出しは必須ですか</summary>
+        <p>
+          必須ではありません。出演者本人が同意した範囲で撮影します。
+          顔出しの可否や映す範囲は、台本の段階でご相談いただけます。
+        </p>
+      </details>
+
+      <details>
+        <summary>広告利用権の範囲はどこまでですか</summary>
+        <p>
+          納品から3か月間、SNS広告での利用を含みます。期間の延長や、SNS広告以外の媒体での利用については、
+          出演者の同意範囲を確認したうえで別途ご相談ください。
+        </p>
+      </details>
+
+      <details>
+        <summary>納期の目安はどれくらいですか</summary>
+        <p>
+          台本の確定後、1〜2週間程度を目安としています。出演者の都合により前後する場合があるため、
+          正式な納期はご相談時に確認してお伝えします。
+        </p>
+      </details>
+
+      <details>
+        <summary>薬機法・景品表示法への配慮はありますか</summary>
+        <p>
+          台本作成時に、効果効能の断定や、根拠のない優良誤認につながる表現を含めないよう確認します。
+          ただし、最終的な表現の適法性は商材や配信方法によって異なるため、配信前の御社でのご確認もお願いしています。
+          体験談の使用が制限される商材については、事前にご相談ください。
+        </p>
+      </details>
+
+      <details>
+        <summary>料金はいくらですか</summary>
+        <p>
+          現在は検証期間中のため、お試し料金はご案内の文面をご確認ください。
+          見本台本の作成は無料です。まずは台本の方向性が合うかどうかからご判断ください。
+        </p>
+      </details>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <h2>まずは見本台本から</h2>
+        <p>
+          御社が扱う商材を1つ教えていただければ、その商材向けの見本台本を1本、無料で作成します。
+          「見本希望」とだけ書いてお送りいただいても構いません。
+        </p>
+        <p class="mail">
+          <a href="mailto:elatowa.info@gmail.com?subject=%E8%A6%8B%E6%9C%AC%E5%8F%B0%E6%9C%AC%E3%81%AE%E4%BE%9D%E9%A0%BC%EF%BC%88%E4%B8%AD%E9%AB%98%E5%B9%B4UGC%E7%B4%A0%E6%9D%90%EF%BC%89">elatowa.info@gmail.com</a>
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>ELATOWA　前原利城</div>
+    <div>本ページは新規事業の検証に伴うご案内です。</div>
+  </div>
+</footer>
+
+</body>
+</html>
