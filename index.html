@@ -140,6 +140,12 @@ footer{padding:28px 0 110px;color:var(--muted);font-size:13px;text-align:center}
   .stat{padding:10px}.stat b{font-size:15px}
 }
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+.business-bar{border-top:1px solid var(--line);background:rgba(7,24,47,.04)}
+.business-links{display:flex;gap:8px;overflow-x:auto;padding:9px 0;scrollbar-width:none}
+.business-links::-webkit-scrollbar{display:none}
+.business-links a{flex:1 0 auto;text-align:center;text-decoration:none;font-size:13px;font-weight:900;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);white-space:nowrap}
+.business-links a:hover{border-color:var(--orange);color:var(--orange)}
+.business-links a[aria-current="page"]{background:var(--orange);border-color:var(--orange);color:#fff}
 </style>
 </head>
 <body>
@@ -148,13 +154,18 @@ footer{padding:28px 0 110px;color:var(--muted);font-size:13px;text-align:center}
   <div class="wrap topbar-in">
     <a class="logo" href="#top">ELATOWA<small>エラトワ</small></a>
     <nav class="nav">
-      <a href="#service1">見積フォロー</a><a href="#screens">実際の画面</a><a href="#price">料金</a><a href="homepage/">ホームページ作り替え</a><a href="#faq">よくある質問</a><a href="#company">会社概要</a>
+      <a href="#service1">見積フォロー</a><a href="#screens">実際の画面</a><a href="#price">料金</a><a href="#faq">よくある質問</a><a href="#company">会社概要</a>
     </nav>
     <div class="top-cta">
       <a class="btn btn-line btn-sm" href="tel:08064489815">📞 電話する</a>
       <a class="btn btn-orange btn-sm" href="#contact">無料で相談する</a>
     </div>
   </div>
+  <div class="business-bar"><nav class="wrap business-links" aria-label="ELATOWAの事業">
+    <a href="./" aria-current="page">見積フォローツール</a>
+    <a href="homepage/">ホームページ作り替え</a>
+    <a href="ugc/">中高年UGC動画</a>
+  </nav></div>
 </header>
 
 <main id="top">
