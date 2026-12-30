@@ -51,3 +51,10 @@
 }
 @media(max-width:369px){.guide h1{font-size:2.02rem}.switches{gap:.375rem}.switches button{padding:.6em .8em}.crumb{gap:.58em;font-size:.82rem}.guide .base a{font-size:.875rem}.guide .mast .logo span{font-size:1.15rem}}
 @media print{.switches,.guide .mast nav,.guide .guide-link{display:none}.notices.is-active section{grid-area:auto;visibility:visible!important;break-inside:avoid}.moment,.opening{display:block}.guide .opening figure{width:50%}}
+/* Keep the list with the shop's introduction, including when the layout stacks. */
+.leadA .services{display:block;margin-top:.55em;font-size:clamp(.875rem,1.08vw,1.25rem);line-height:1.65;font-weight:var(--heavy);letter-spacing:-.025em;color:var(--spot);white-space:nowrap}
+.leadA .services span{padding:0 .16em}
+.faq #seo p+p{padding-top:0}
+@media(min-width:761px) and (max-width:1040px){.leadA h1{width:min(66%,calc(100% - 298px))}}
+@media(max-width:760px){.leadA .services{margin-top:5px;font-size:clamp(.875rem,3.45vw,1.125rem)}}
+@media(max-width:365px){.leadA .services span{padding:0}.leadA .services{letter-spacing:-.04em}}
