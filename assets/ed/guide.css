@@ -1,0 +1,10 @@
+.guide{--grape:#1734c9;--lilac:#e7e6ff;--spot:#1538dc;background:#fffef9}
+.guide .mast{padding-block:1.4rem;height:auto;min-height:78px;align-items:center;display:flex;justify-content:space-between}
+.guide .studio{display:flex;width:clamp(168px,15.6vw,268px);min-height:44px;align-items:center;gap:4.6%;color:var(--spot)}
+.guide .studio svg:first-child{width:16.4%}
+.guide .studio .word{width:79%;height:auto;margin:0;padding:0}
+.guide .mast .ask{background:var(--spot);color:#fff;border:none;border-radius:5px;min-height:48px;align-items:center;gap:.6em;justify-content:center;display:flex;padding:.7em 1.3em}
+.guide .mast .symbol{width:1.25em}
+.guide .mast nav{display:flex;gap:1.8rem;align-items:center}
+.guide .mast nav a{font-weight:800}
+@media(max-width:800px){.guide .mast{padding-block:.59rem;min-height:65px}.guide .studio{width:clamp(128px,37vw,178px)}.guide .mast nav a:not(.ask){display:none}.guide .mast .ask{padding:.35em .8em;font-size:.9rem;min-height:44px}}
