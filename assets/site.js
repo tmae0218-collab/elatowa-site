@@ -53,6 +53,13 @@
  for(let btn of all('button[data-close]'))btn.addEventListener('click',close)
  q('[data-contact]').addEventListener('click',close)
  document.body.classList.remove("no-demo")
+ // Instagram sometimes appends tracking parameters after the fragment.
+ if (location.hash.startsWith('#work?') && window.scrollY === 0) {
+  const params = new URLSearchParams(location.hash.slice('#work?'.length))
+  if (params.get('utm_source') === 'ig' || params.has('fbclid')) {
+   document.getElementById('work')?.scrollIntoView({block:'start'})
+  }
+ }
  dialog.addEventListener('click',ev=>{
   if(ev.target!==dialog)return
   const r=dialog.getBoundingClientRect()
